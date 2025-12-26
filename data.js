@@ -1,0 +1,48 @@
+const terms = [
+  { ar:"ارتفاع ضغط الدم", en:"Hypertension", pron:"هايبرتنشن" },
+  { ar:"انخفاض ضغط الدم", en:"Hypotension", pron:"هايبو تنشن" },
+  { ar:"السكري", en:"Diabetes Mellitus", pron:"دايابيتِس مِلِتَس" },
+  { ar:"فقر الدم", en:"Anemia", pron:"أنيميا" },
+  { ar:"الربو", en:"Asthma", pron:"أزمـا" },
+  { ar:"التهاب رئوي", en:"Pneumonia", pron:"نيمونيا" },
+  { ar:"التهاب القصبات", en:"Bronchitis", pron:"برونكايتِس" },
+  { ar:"سعال", en:"Cough", pron:"كوف" },
+  { ar:"ضيق التنفس", en:"Dyspnea", pron:"دِسبنيا" },
+  { ar:"حمّى", en:"Fever", pron:"فيفَر" },
+
+  { ar:"صداع", en:"Headache", pron:"هِدِيك" },
+  { ar:"دوار", en:"Dizziness", pron:"دِزِنِس" },
+  { ar:"إغماء", en:"Syncope", pron:"سينكوبي" },
+  { ar:"غثيان", en:"Nausea", pron:"نوزيا" },
+  { ar:"قيء", en:"Vomiting", pron:"فومِتِنغ" },
+  { ar:"إسهال", en:"Diarrhea", pron:"دايرِيا" },
+  { ar:"إمساك", en:"Constipation", pron:"كونستِبيشن" },
+  { ar:"آلام البطن", en:"Abdominal Pain", pron:"أبدومِنَل بين" },
+  { ar:"فقدان الشهية", en:"Anorexia", pron:"أنوريكسيا" },
+  { ar:"جفاف", en:"Dehydration", pron:"ديهايدريشن" },
+
+  { ar:"عدوى", en:"Infection", pron:"إنفكشن" },
+  { ar:"التهاب", en:"Inflammation", pron:"إنفلاميشن" },
+  { ar:"تعفن الدم", en:"Sepsis", pron:"سيبسِس" },
+  { ar:"مناعة", en:"Immunity", pron:"إميونيتي" },
+  { ar:"فيروس", en:"Virus", pron:"فايرَس" },
+  { ar:"بكتيريا", en:"Bacteria", pron:"باكتيريا" },
+  { ar:"فطريات", en:"Fungi", pron:"فانجاي" },
+
+  { ar:"مضاد حيوي", en:"Antibiotic", pron:"أنتيبايوتك" },
+  { ar:"مسكن ألم", en:"Analgesic", pron:"أنالجِزِك" },
+  { ar:"خافض حرارة", en:"Antipyretic", pron:"أنتيبايرِتك" },
+  { ar:"مضاد التهاب", en:"Anti-inflammatory", pron:"أنتي إنفلاماتوري" },
+
+  { ar:"تخطيط القلب", en:"ECG", pron:"إي سي جي" },
+  { ar:"ضغط الدم", en:"Blood Pressure", pron:"بلَد برِشَر" },
+  { ar:"نبض", en:"Pulse", pron:"بولس" },
+  { ar:"معدل التنفس", en:"Respiratory Rate", pron:"ريسبِرَتوري ريت" },
+  { ar:"درجة الحرارة", en:"Body Temperature", pron:"بودي تِمبرتشر" },
+
+  { ar:"قسطرة وريدية", en:"Cannula", pron:"كانيولا" },
+  { ar:"محلول وريدي", en:"IV Fluids", pron:"آي في فلويدز" },
+  { ar:"حقن", en:"Injection", pron:"إنجكشن" },
+  { ar:"تعقيم", en:"Sterilization", pron:"ستيرلايزيشن" },
+  { ar:"مكافحة العدوى", en:"Infection Control", pron:"إنفكشن كنترول" }
+];

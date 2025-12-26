@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>قاموس المصطلحات الطبية</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f6f7fb">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">MB</div>
+      <div>
+        <h1>قاموس المصطلحات الطبية</h1>
+        <p class="sub">بحث عربي • نطق إنجليزي 🔊 • يعمل بدون نت</p>
+      </div>
+    </div>
+
+    <div class="bar">
+      <input id="q" type="search" placeholder="ابحث بالعربي… مثال: التهاب / ضغط / سكر" autocomplete="off" />
+      <button id="clear" class="btn ghost" type="button">مسح</button>
+    </div>
+<div class="meta">
+  <span id="count">—</span>
+  <span class="dot">•</span>
+  <button id="favToggle" class="btn ghost" type="button">⭐ المفضلة</button>
+  <button id="themeToggle" class="btn" type="button">🌙 الوضع الليلي</button>
+  <span class="dot">•</span>
+  <span class="hint">اضغط 🔊 لنطق المصطلح بالإنجليزي</span>
+</div>
+  </header>
+
+  <main class="wrap">
+    <section id="list" class="list"></section>
+
+    <section id="empty" class="empty hidden">
+      <h2>ما لقينا نتائج</h2>
+      <p>جرّب كلمة ثانية أو اضغط “مسح”.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>محمد باحقينه</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
